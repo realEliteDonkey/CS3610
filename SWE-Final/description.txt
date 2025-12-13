@@ -1,0 +1,7 @@
+For this problem, I will use a facade as the structural design pattern. The user 
+does not want to interact with the inner workings of how their order is pocessed, meal is made, 
+or delivered. A facade will provide a simple and digestible interface for the customer to 
+place and receive orders. A facade hides all these details.
+
+Client only interacts with WaiterFacade. WaiterFacade interacts with all other subsystems
+
